@@ -1,0 +1,569 @@
+{
+  "1": {
+    "il_kodu": "1",
+    "il_adi": "Adana",
+    "lon": 35.594837,
+    "lat": 37.461414,
+    "alan_km2": 1.61
+  },
+  "2": {
+    "il_kodu": "2",
+    "il_adi": "Adıyaman",
+    "lon": 38.335741,
+    "lat": 37.804617,
+    "alan_km2": 0.76
+  },
+  "3": {
+    "il_kodu": "3",
+    "il_adi": "Afyon",
+    "lon": 30.655669,
+    "lat": 38.622477,
+    "alan_km2": 1.52
+  },
+  "4": {
+    "il_kodu": "4",
+    "il_adi": "Ağrı",
+    "lon": 43.268718,
+    "lat": 39.574599,
+    "alan_km2": 1.08
+  },
+  "68": {
+    "il_kodu": "68",
+    "il_adi": "Aksaray",
+    "lon": 33.841554,
+    "lat": 38.371059,
+    "alan_km2": 0.79
+  },
+  "5": {
+    "il_kodu": "5",
+    "il_adi": "Amasya",
+    "lon": 35.721333,
+    "lat": 40.691394,
+    "alan_km2": 0.66
+  },
+  "6": {
+    "il_kodu": "6",
+    "il_adi": "Ankara",
+    "lon": 32.617503,
+    "lat": 39.795151,
+    "alan_km2": 2.71
+  },
+  "7": {
+    "il_kodu": "7",
+    "il_adi": "Antalya",
+    "lon": 30.921099,
+    "lat": 36.798634,
+    "alan_km2": 2.14
+  },
+  "75": {
+    "il_kodu": "75",
+    "il_adi": "Ardahan",
+    "lon": 42.762138,
+    "lat": 41.116244,
+    "alan_km2": 0.51
+  },
+  "8": {
+    "il_kodu": "8",
+    "il_adi": "Artvin",
+    "lon": 41.816674,
+    "lat": 41.109555,
+    "alan_km2": 0.83
+  },
+  "9": {
+    "il_kodu": "9",
+    "il_adi": "Aydın",
+    "lon": 28.017582,
+    "lat": 37.752833,
+    "alan_km2": 0.82
+  },
+  "10": {
+    "il_kodu": "10",
+    "il_adi": "Balıkesir",
+    "lon": 27.866003,
+    "lat": 39.675079,
+    "alan_km2": 1.55
+  },
+  "74": {
+    "il_kodu": "74",
+    "il_adi": "Bartın",
+    "lon": 32.469061,
+    "lat": 41.54866,
+    "alan_km2": 0.28
+  },
+  "72": {
+    "il_kodu": "72",
+    "il_adi": "Batman",
+    "lon": 41.408126,
+    "lat": 38.001023,
+    "alan_km2": 0.45
+  },
+  "69": {
+    "il_kodu": "69",
+    "il_adi": "Bayburt",
+    "lon": 40.231455,
+    "lat": 40.236883,
+    "alan_km2": 0.36
+  },
+  "11": {
+    "il_kodu": "11",
+    "il_adi": "Bilecik",
+    "lon": 30.120049,
+    "lat": 40.116039,
+    "alan_km2": 0.49
+  },
+  "12": {
+    "il_kodu": "12",
+    "il_adi": "Bingöl",
+    "lon": 40.721689,
+    "lat": 39.045723,
+    "alan_km2": 0.85
+  },
+  "13": {
+    "il_kodu": "13",
+    "il_adi": "Bitlis",
+    "lon": 42.402542,
+    "lat": 38.55056,
+    "alan_km2": 0.9
+  },
+  "14": {
+    "il_kodu": "14",
+    "il_adi": "Bolu",
+    "lon": 31.667211,
+    "lat": 40.600979,
+    "alan_km2": 0.88
+  },
+  "15": {
+    "il_kodu": "15",
+    "il_adi": "Burdur",
+    "lon": 30.090706,
+    "lat": 37.422936,
+    "alan_km2": 0.74
+  },
+  "16": {
+    "il_kodu": "16",
+    "il_adi": "Bursa",
+    "lon": 29.026688,
+    "lat": 40.114867,
+    "alan_km2": 1.15
+  },
+  "17": {
+    "il_kodu": "17",
+    "il_adi": "Çanakkale",
+    "lon": 26.751758,
+    "lat": 40.056196,
+    "alan_km2": 1.03
+  },
+  "18": {
+    "il_kodu": "18",
+    "il_adi": "Çankırı",
+    "lon": 33.427131,
+    "lat": 40.689688,
+    "alan_km2": 0.85
+  },
+  "19": {
+    "il_kodu": "19",
+    "il_adi": "Çorum",
+    "lon": 34.662207,
+    "lat": 40.566445,
+    "alan_km2": 1.31
+  },
+  "20": {
+    "il_kodu": "20",
+    "il_adi": "Denizli",
+    "lon": 29.262841,
+    "lat": 37.734038,
+    "alan_km2": 1.11
+  },
+  "21": {
+    "il_kodu": "21",
+    "il_adi": "Diyarbakır",
+    "lon": 40.346599,
+    "lat": 38.135998,
+    "alan_km2": 1.52
+  },
+  "81": {
+    "il_kodu": "81",
+    "il_adi": "Düzce",
+    "lon": 31.267912,
+    "lat": 40.894285,
+    "alan_km2": 0.26
+  },
+  "22": {
+    "il_kodu": "22",
+    "il_adi": "Edirne",
+    "lon": 26.603329,
+    "lat": 41.245502,
+    "alan_km2": 0.66
+  },
+  "23": {
+    "il_kodu": "23",
+    "il_adi": "Elazığ",
+    "lon": 39.427311,
+    "lat": 38.676289,
+    "alan_km2": 0.96
+  },
+  "24": {
+    "il_kodu": "24",
+    "il_adi": "Erzincan",
+    "lon": 39.316177,
+    "lat": 39.665835,
+    "alan_km2": 1.21
+  },
+  "25": {
+    "il_kodu": "25",
+    "il_adi": "Erzurum",
+    "lon": 41.562592,
+    "lat": 40.054964,
+    "alan_km2": 2.57
+  },
+  "26": {
+    "il_kodu": "26",
+    "il_adi": "Eskişehir",
+    "lon": 31.078728,
+    "lat": 39.598672,
+    "alan_km2": 1.47
+  },
+  "27": {
+    "il_kodu": "27",
+    "il_adi": "Gaziantep",
+    "lon": 37.343919,
+    "lat": 37.091841,
+    "alan_km2": 0.73
+  },
+  "28": {
+    "il_kodu": "28",
+    "il_adi": "Giresun",
+    "lon": 38.591198,
+    "lat": 40.575711,
+    "alan_km2": 0.73
+  },
+  "29": {
+    "il_kodu": "29",
+    "il_adi": "Gümüşhane",
+    "lon": 39.413241,
+    "lat": 40.332043,
+    "alan_km2": 0.7
+  },
+  "30": {
+    "il_kodu": "30",
+    "il_adi": "Hakkari",
+    "lon": 44.108989,
+    "lat": 37.435387,
+    "alan_km2": 0.63
+  },
+  "31": {
+    "il_kodu": "31",
+    "il_adi": "Hatay",
+    "lon": 36.256304,
+    "lat": 36.441719,
+    "alan_km2": 0.58
+  },
+  "76": {
+    "il_kodu": "76",
+    "il_adi": "Iğdır",
+    "lon": 43.96422,
+    "lat": 39.9038,
+    "alan_km2": 0.42
+  },
+  "32": {
+    "il_kodu": "32",
+    "il_adi": "Isparta",
+    "lon": 30.952847,
+    "lat": 37.922724,
+    "alan_km2": 0.91
+  },
+  "34": {
+    "il_kodu": "34",
+    "il_adi": "İstanbul",
+    "lon": 28.847075,
+    "lat": 41.148809,
+    "alan_km2": 0.51
+  },
+  "35": {
+    "il_kodu": "35",
+    "il_adi": "İzmir",
+    "lon": 27.312206,
+    "lat": 38.483712,
+    "alan_km2": 1.28
+  },
+  "46": {
+    "il_kodu": "46",
+    "il_adi": "Kahramanmaraş",
+    "lon": 36.985678,
+    "lat": 37.920834,
+    "alan_km2": 1.49
+  },
+  "78": {
+    "il_kodu": "78",
+    "il_adi": "Karabük",
+    "lon": 32.632696,
+    "lat": 41.166084,
+    "alan_km2": 0.35
+  },
+  "70": {
+    "il_kodu": "70",
+    "il_adi": "Karaman",
+    "lon": 33.193218,
+    "lat": 37.042956,
+    "alan_km2": 0.84
+  },
+  "36": {
+    "il_kodu": "36",
+    "il_adi": "Kars",
+    "lon": 43.065956,
+    "lat": 40.473896,
+    "alan_km2": 1.1
+  },
+  "37": {
+    "il_kodu": "37",
+    "il_adi": "Kastamonu",
+    "lon": 33.669398,
+    "lat": 41.490843,
+    "alan_km2": 1.45
+  },
+  "38": {
+    "il_kodu": "38",
+    "il_adi": "Kayseri",
+    "lon": 35.85646,
+    "lat": 38.678863,
+    "alan_km2": 1.65
+  },
+  "79": {
+    "il_kodu": "79",
+    "il_adi": "Kilis",
+    "lon": 37.144721,
+    "lat": 36.807091,
+    "alan_km2": 0.14
+  },
+  "71": {
+    "il_kodu": "71",
+    "il_adi": "Kırıkkale",
+    "lon": 33.698339,
+    "lat": 39.779391,
+    "alan_km2": 0.49
+  },
+  "39": {
+    "il_kodu": "39",
+    "il_adi": "Kırklareli",
+    "lon": 27.444295,
+    "lat": 41.68171,
+    "alan_km2": 0.69
+  },
+  "40": {
+    "il_kodu": "40",
+    "il_adi": "Kırşehir",
+    "lon": 34.168484,
+    "lat": 39.315558,
+    "alan_km2": 0.71
+  },
+  "41": {
+    "il_kodu": "41",
+    "il_adi": "Kocaeli",
+    "lon": 29.895199,
+    "lat": 40.858647,
+    "alan_km2": 0.43
+  },
+  "42": {
+    "il_kodu": "42",
+    "il_adi": "Konya",
+    "lon": 32.639883,
+    "lat": 38.038215,
+    "alan_km2": 4.2
+  },
+  "43": {
+    "il_kodu": "43",
+    "il_adi": "Kütahya",
+    "lon": 29.587906,
+    "lat": 39.272578,
+    "alan_km2": 1.28
+  },
+  "44": {
+    "il_kodu": "44",
+    "il_adi": "Malatya",
+    "lon": 38.116406,
+    "lat": 38.51244,
+    "alan_km2": 1.19
+  },
+  "45": {
+    "il_kodu": "45",
+    "il_adi": "Manisa",
+    "lon": 28.147805,
+    "lat": 38.765132,
+    "alan_km2": 1.37
+  },
+  "47": {
+    "il_kodu": "47",
+    "il_adi": "Mardin",
+    "lon": 40.898815,
+    "lat": 37.366188,
+    "alan_km2": 1.07
+  },
+  "33": {
+    "il_kodu": "33",
+    "il_adi": "Mersin",
+    "lon": 33.827588,
+    "lat": 36.691361,
+    "alan_km2": 1.54
+  },
+  "48": {
+    "il_kodu": "48",
+    "il_adi": "Muğla",
+    "lon": 28.468516,
+    "lat": 37.027036,
+    "alan_km2": 1.3
+  },
+  "49": {
+    "il_kodu": "49",
+    "il_adi": "Muş",
+    "lon": 41.882325,
+    "lat": 39.01377,
+    "alan_km2": 0.85
+  },
+  "50": {
+    "il_kodu": "50",
+    "il_adi": "Nevşehir",
+    "lon": 34.691131,
+    "lat": 38.811587,
+    "alan_km2": 0.53
+  },
+  "51": {
+    "il_kodu": "51",
+    "il_adi": "Niğde",
+    "lon": 34.736851,
+    "lat": 37.953795,
+    "alan_km2": 0.74
+  },
+  "52": {
+    "il_kodu": "52",
+    "il_adi": "Ordu",
+    "lon": 37.536615,
+    "lat": 40.787477,
+    "alan_km2": 0.63
+  },
+  "80": {
+    "il_kodu": "80",
+    "il_adi": "Osmaniye",
+    "lon": 36.245215,
+    "lat": 37.265255,
+    "alan_km2": 0.31
+  },
+  "53": {
+    "il_kodu": "53",
+    "il_adi": "Rize",
+    "lon": 40.869643,
+    "lat": 40.932296,
+    "alan_km2": 0.39
+  },
+  "54": {
+    "il_kodu": "54",
+    "il_adi": "Sakarya",
+    "lon": 30.5404,
+    "lat": 40.74137,
+    "alan_km2": 0.5
+  },
+  "55": {
+    "il_kodu": "55",
+    "il_adi": "Samsun",
+    "lon": 36.017654,
+    "lat": 41.212849,
+    "alan_km2": 1.02
+  },
+  "63": {
+    "il_kodu": "63",
+    "il_adi": "Şanlıurfa",
+    "lon": 39.103527,
+    "lat": 37.250351,
+    "alan_km2": 1.99
+  },
+  "56": {
+    "il_kodu": "56",
+    "il_adi": "Siirt",
+    "lon": 42.185185,
+    "lat": 37.948147,
+    "alan_km2": 0.51
+  },
+  "57": {
+    "il_kodu": "57",
+    "il_adi": "Sinop",
+    "lon": 34.883505,
+    "lat": 41.623293,
+    "alan_km2": 0.65
+  },
+  "73": {
+    "il_kodu": "73",
+    "il_adi": "Şırnak",
+    "lon": 42.615678,
+    "lat": 37.506909,
+    "alan_km2": 0.8
+  },
+  "58": {
+    "il_kodu": "58",
+    "il_adi": "Sivas",
+    "lon": 37.316244,
+    "lat": 39.567866,
+    "alan_km2": 2.97
+  },
+  "59": {
+    "il_kodu": "59",
+    "il_adi": "Tekirdağ",
+    "lon": 27.445393,
+    "lat": 41.111923,
+    "alan_km2": 0.71
+  },
+  "60": {
+    "il_kodu": "60",
+    "il_adi": "Tokat",
+    "lon": 36.606832,
+    "lat": 40.365644,
+    "alan_km2": 1.04
+  },
+  "61": {
+    "il_kodu": "61",
+    "il_adi": "Trabzon",
+    "lon": 39.818466,
+    "lat": 40.797316,
+    "alan_km2": 0.54
+  },
+  "62": {
+    "il_kodu": "62",
+    "il_adi": "Tunceli",
+    "lon": 39.511719,
+    "lat": 39.188562,
+    "alan_km2": 0.84
+  },
+  "64": {
+    "il_kodu": "64",
+    "il_adi": "Uşak",
+    "lon": 29.360315,
+    "lat": 38.534662,
+    "alan_km2": 0.51
+  },
+  "65": {
+    "il_kodu": "65",
+    "il_adi": "Van",
+    "lon": 43.637862,
+    "lat": 38.475794,
+    "alan_km2": 2.18
+  },
+  "77": {
+    "il_kodu": "77",
+    "il_adi": "Yalova",
+    "lon": 29.123572,
+    "lat": 40.586842,
+    "alan_km2": 0.07
+  },
+  "66": {
+    "il_kodu": "66",
+    "il_adi": "Yozgat",
+    "lon": 35.250737,
+    "lat": 39.662836,
+    "alan_km2": 1.38
+  },
+  "67": {
+    "il_kodu": "67",
+    "il_adi": "Zonguldak",
+    "lon": 31.841167,
+    "lat": 41.252086,
+    "alan_km2": 0.33
+  }
+}

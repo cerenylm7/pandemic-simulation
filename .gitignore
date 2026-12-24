@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+*.iml
+
+# Patient-level data is never committed (see README for the source)
+*.xlsx
+
+# Generated output
+catboost_info/
+xai_outputs/
+xai_models/
+*.log
+catboost_model_2*.cbm
+feature_names_2*.pkl
+feature_importance_2*.csv
+covid_mortality_model.pkl
+simulation_status.txt
+
+# Local leftovers from before the clean-up
+_local_archive/
+_archive_old_matplotlib/

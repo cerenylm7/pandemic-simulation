@@ -1,0 +1,22 @@
+# COVID-19 Pandemi Simülasyonu Gereksinimleri
+
+# Temel veri işleme kütüphaneleri
+pandas>=1.3.0          # Excel ve CSV dosyaları için (bireyler.csv, Mortality_CovidData.xlsx)
+numpy>=1.21.0          # Matematiksel hesaplamalar için
+matplotlib>=3.4.0      # Grafik çizme (gorsellestirme.py için)
+scikit-learn>=1.0.0    # Makine öğrenmesi (covid_mortality_model.pkl için)
+openpyxl>=3.0.7        # Excel dosyaları okuma/yazma (Mortality_CovidData.xlsx için)
+
+# AI/ML modelleri
+lightgbm>=3.3.0        # LightGBM modeli
+catboost>=1.0.0        # CatBoost modeli (catboost_info klasörü için)
+joblib>=1.0.0          # Model kaydetme/yükleme (.pkl dosyaları için)
+
+# Görselleştirme ve animasyon
+seaborn>=0.11.0        # İstatistiksel grafikler
+plotly>=5.0.0          # İnteraktif grafikler
+pygame>=2.0.0          # Canlı simülasyon animasyonu (muhtemelen)
+
+# Yardımcı kütüphaneler
+tqdm>=4.60.0           # İlerleme çubukları
+warnings               # Uyarı kontrolü (built-in)
