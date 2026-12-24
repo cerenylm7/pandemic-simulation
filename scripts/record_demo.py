@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 APP = "com.example.pandemi_uyg"
 WIDTH, CAPTION = 360, 34
+PLAYBACK_WAIT = 65  # seconds for the page to load and play all 30 days on the emulator
 
 
 class Phone:
@@ -103,9 +104,6 @@ def tour(phone: Phone) -> None:
     time.sleep(5)
 
 
-PLAYBACK_WAIT = 45  # seconds for the page to load and play all 30 days on the emulator
-
-
 def write_gif(frames: list[tuple[float, Image.Image]], speed: float, path: Path) -> None:
     font = ImageFont.load_default(size=15)
     images, durations = [], []
@@ -115,7 +113,7 @@ def write_gif(frames: list[tuple[float, Image.Image]], speed: float, path: Path)
         canvas.paste(screen, (0, CAPTION))
         text = f"Real time {moment:4.0f} s   ·   played {speed:g}x faster"
         ImageDraw.Draw(canvas).text((WIDTH / 2, CAPTION / 2), text, "white", font=font, anchor="mm")
-        images.append(canvas.quantize(96, dither=Image.Dither.NONE))
+        images.append(canvas.quantize(256, dither=Image.Dither.NONE))
         durations.append(max(20, round((following - moment) * 1000 / speed)))
     path.parent.mkdir(parents=True, exist_ok=True)
     images[0].save(
@@ -126,7 +124,7 @@ def write_gif(frames: list[tuple[float, Image.Image]], speed: float, path: Path)
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--adb", default="adb")
-    parser.add_argument("--speed", type=float, default=3)
+    parser.add_argument("--speed", type=float, default=5)
     parser.add_argument("--output", type=Path, default=Path("docs/demo.gif"))
     args = parser.parse_args()
 
