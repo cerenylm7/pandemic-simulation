@@ -10,10 +10,12 @@ __pycache__/
 *.iml
 
 # Patient-level data is never committed (see README for the source)
+data/raw/
 *.xlsx
 
 # Generated output
 catboost_info/
+outputs/
 xai_outputs/
 xai_models/
 *.log
