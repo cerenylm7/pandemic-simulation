@@ -1,16 +1,10 @@
-# pandemi_uyg
+# Mobile client
 
-A new Flutter project.
+Flutter app for the API in this repository. It is developed and tested on Android.
 
-## Getting Started
+```
+flutter run                                              # Android emulator
+flutter run --dart-define=API_URL=http://<computer-ip>:8000   # phone on the same network
+```
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+For a phone, start the API with `uv run pandemic-sim serve --host 0.0.0.0`.
