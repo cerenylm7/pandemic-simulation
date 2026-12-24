@@ -74,8 +74,10 @@ class Explainer:
     def lime_weights(self, index: int, count: int = 10):
         self._check(index)
         # A fresh random state per call: the same patient always gets the same answer.
-        self.lime.random_state = np.random.RandomState(index)
-        self.lime.base.random_state = self.lime.random_state
+        # LIME keeps its random state in three places.
+        state = np.random.RandomState(index)
+        for part in (self.lime, self.lime.base, self.lime.discretizer):
+            part.random_state = state
         return self.lime.explain_instance(
             self.filled.iloc[index].to_numpy(),
             lambda x: self.model.predict_proba(pd.DataFrame(x, columns=FEATURES)),
