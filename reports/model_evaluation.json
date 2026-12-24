@@ -1,0 +1,144 @@
+{
+  "rows": 4711,
+  "deaths": 1148,
+  "features": 33,
+  "protocol": "5-fold stratified cross-validation, repeated 2 times",
+  "cross_validation": {
+    "Logistic regression, age only": {
+      "auc": 0.7015,
+      "pr_auc": 0.3947,
+      "brier": 0.168,
+      "calibration_error": 0.0136,
+      "mean_predicted": 0.2437,
+      "observed": 0.2437
+    },
+    "Logistic regression, severity score only": {
+      "auc": 0.7761,
+      "pr_auc": 0.5239,
+      "brier": 0.1495,
+      "calibration_error": 0.0165,
+      "mean_predicted": 0.2437,
+      "observed": 0.2437
+    },
+    "CatBoost, original recipe": {
+      "auc": 0.7914,
+      "pr_auc": 0.5896,
+      "brier": 0.1892,
+      "calibration_error": 0.2035,
+      "mean_predicted": 0.4472,
+      "observed": 0.2437
+    },
+    "Logistic regression, original features": {
+      "auc": 0.8159,
+      "pr_auc": 0.6442,
+      "brier": 0.1325,
+      "calibration_error": 0.0123,
+      "mean_predicted": 0.2435,
+      "observed": 0.2437
+    },
+    "Logistic regression, raw values": {
+      "auc": 0.8337,
+      "pr_auc": 0.6667,
+      "brier": 0.1264,
+      "calibration_error": 0.0146,
+      "mean_predicted": 0.2435,
+      "observed": 0.2437
+    },
+    "CatBoost, raw values without blood pressure": {
+      "auc": 0.8281,
+      "pr_auc": 0.6175,
+      "brier": 0.1339,
+      "calibration_error": 0.0171,
+      "mean_predicted": 0.2418,
+      "observed": 0.2437
+    },
+    "CatBoost, raw values (this project)": {
+      "auc": 0.8625,
+      "pr_auc": 0.7136,
+      "brier": 0.1167,
+      "calibration_error": 0.0239,
+      "mean_predicted": 0.2412,
+      "observed": 0.2437
+    }
+  },
+  "final_auc_95ci": [
+    0.8497,
+    0.876
+  ],
+  "auc_difference_95ci": {
+    "CatBoost, raw values (this project) minus CatBoost, original recipe": [
+      0.0566,
+      0.077
+    ],
+    "CatBoost, raw values (this project) minus Logistic regression, original features": [
+      0.0374,
+      0.0568
+    ],
+    "CatBoost, raw values (this project) minus Logistic regression, raw values": [
+      0.0209,
+      0.0372
+    ]
+  },
+  "train_on_first_3_weeks_test_on_next_3": {
+    "Logistic regression, age only": {
+      "auc": 0.718,
+      "pr_auc": 0.384,
+      "brier": 0.1568,
+      "calibration_error": 0.0195,
+      "mean_predicted": 0.2366,
+      "observed": 0.2236
+    },
+    "Logistic regression, severity score only": {
+      "auc": 0.743,
+      "pr_auc": 0.4443,
+      "brier": 0.1509,
+      "calibration_error": 0.0399,
+      "mean_predicted": 0.2304,
+      "observed": 0.2236
+    },
+    "CatBoost, original recipe": {
+      "auc": 0.7544,
+      "pr_auc": 0.5081,
+      "brier": 0.1751,
+      "calibration_error": 0.1348,
+      "mean_predicted": 0.3506,
+      "observed": 0.2236
+    },
+    "Logistic regression, original features": {
+      "auc": 0.7588,
+      "pr_auc": 0.5257,
+      "brier": 0.1505,
+      "calibration_error": 0.0645,
+      "mean_predicted": 0.2274,
+      "observed": 0.2236
+    },
+    "Logistic regression, raw values": {
+      "auc": 0.789,
+      "pr_auc": 0.5524,
+      "brier": 0.1427,
+      "calibration_error": 0.0634,
+      "mean_predicted": 0.2282,
+      "observed": 0.2236
+    },
+    "CatBoost, raw values without blood pressure": {
+      "auc": 0.7626,
+      "pr_auc": 0.4746,
+      "brier": 0.1506,
+      "calibration_error": 0.0511,
+      "mean_predicted": 0.2301,
+      "observed": 0.2236
+    },
+    "CatBoost, raw values (this project)": {
+      "auc": 0.7995,
+      "pr_auc": 0.5604,
+      "brier": 0.1407,
+      "calibration_error": 0.0636,
+      "mean_predicted": 0.2354,
+      "observed": 0.2236
+    }
+  },
+  "originally_reported": {
+    "auc": 0.8188,
+    "note": "optimistic: early stopping saw the test set"
+  }
+}
