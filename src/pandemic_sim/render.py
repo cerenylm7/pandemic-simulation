@@ -34,20 +34,19 @@ def _borders() -> go.Scatter:
         mode="lines",
         line={"color": "#9AA0A6", "width": 0.8},
         hoverinfo="skip",
-        showlegend=False,
     )
 
 
 def _agents(result: SimulationResult, index: int) -> list[go.Scatter]:
+    # Plain SVG markers: WebGL ones are faster but do not work in every phone browser.
     traces = []
-    for state, (label, color, size) in STYLE.items():
-        points = result.positions[index][result.states[index] == state].astype(float).round(2)
+    for state, (_, color, size) in STYLE.items():
+        points = result.positions[index][result.states[index] == state]
         traces.append(
             go.Scatter(
                 x=points[:, 0],
                 y=points[:, 1],
                 mode="markers",
-                name=label,
                 hoverinfo="skip",
                 marker={"color": color, "size": size, "opacity": 0.8},
             )
@@ -57,7 +56,10 @@ def _agents(result: SimulationResult, index: int) -> list[go.Scatter]:
 
 def _title(result: SimulationResult, index: int) -> dict:
     row = result.history.iloc[index]
-    counts = "  ·  ".join(f"{STYLE[s][0]} {int(row[s.name.lower()]):,}" for s in State)
+    counts = "  ".join(
+        f"<span style='color:{color}'>\u25cf</span> {label} {int(row[state.name.lower()]):,}"
+        for state, (label, color, _) in STYLE.items()
+    )
     return {"text": f"<b>Day {row['day']:g}</b><br><sup>{counts}</sup>", "x": 0.5}
 
 
@@ -88,7 +90,7 @@ def build_figure(result: SimulationResult) -> go.Figure:
         title=_title(result, 0),
         margin={"l": 10, "r": 10, "t": 80, "b": 10},
         plot_bgcolor="white",
-        legend={"orientation": "h", "x": 0.5, "xanchor": "center", "y": 1.0, "yanchor": "bottom"},
+        showlegend=False,
         xaxis={"visible": False, "range": [25.5, 45], "fixedrange": True},
         yaxis={
             "visible": False,
